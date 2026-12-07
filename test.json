@@ -1,0 +1,50 @@
+{
+  "order id" : 8001,
+  "customer" :
+  {
+    "name" : "TOM",
+    "email" : "tom@test.com"
+  },
+  "products" : 
+  [
+  {
+    "name" : "T-shirt",
+    "quantity" : 3,
+    "price" : 899,
+    "details" : 
+    {
+      "brand" : "Cinnura",
+      "color" : "Red"
+    }
+  },
+  
+  {
+    "name" : "Shirt",
+    "quantity" : 4,
+    "price" : 1599,
+    "details" : 
+    {
+      "brand" : "Nike",
+      "color" : " Black"
+    }
+  },
+
+  {
+    "name" : "Jeans",
+    "quantity" : 5,
+    "price" : 2999,
+    "details" : 
+    {
+      "brand" : "jaguar",
+      "color" : " Black"
+    }
+  }
+
+  ],
+  "payment" : 
+  {
+    "method" : "UPI",
+    "amount" : 24088,
+    "success" : true
+  }
+}
